@@ -109,26 +109,30 @@
             // pointToolStripMenuItem1
             // 
             this.pointToolStripMenuItem1.Name = "pointToolStripMenuItem1";
-            this.pointToolStripMenuItem1.Size = new System.Drawing.Size(149, 22);
+            this.pointToolStripMenuItem1.Size = new System.Drawing.Size(180, 22);
             this.pointToolStripMenuItem1.Text = "Точка";
+            this.pointToolStripMenuItem1.Click += new System.EventHandler(this.pointToolStripMenuItem_Click_1);
             // 
             // lineToolStripMenuItem1
             // 
             this.lineToolStripMenuItem1.Name = "lineToolStripMenuItem1";
-            this.lineToolStripMenuItem1.Size = new System.Drawing.Size(149, 22);
+            this.lineToolStripMenuItem1.Size = new System.Drawing.Size(180, 22);
             this.lineToolStripMenuItem1.Text = "Лінія";
+            this.lineToolStripMenuItem1.Click += new System.EventHandler(this.lineToolStripMenuItem_Click_1);
             // 
             // rectToolStripMenuItem1
             // 
             this.rectToolStripMenuItem1.Name = "rectToolStripMenuItem1";
-            this.rectToolStripMenuItem1.Size = new System.Drawing.Size(149, 22);
+            this.rectToolStripMenuItem1.Size = new System.Drawing.Size(180, 22);
             this.rectToolStripMenuItem1.Text = "Прямокутник";
+            this.rectToolStripMenuItem1.Click += new System.EventHandler(this.rectToolStripMenuItem_Click_1);
             // 
             // ellipseToolStripMenuItem1
             // 
             this.ellipseToolStripMenuItem1.Name = "ellipseToolStripMenuItem1";
-            this.ellipseToolStripMenuItem1.Size = new System.Drawing.Size(149, 22);
+            this.ellipseToolStripMenuItem1.Size = new System.Drawing.Size(180, 22);
             this.ellipseToolStripMenuItem1.Text = "Еліпс";
+            this.ellipseToolStripMenuItem1.Click += new System.EventHandler(this.ellipseToolStripMenuItem_Click_1);
             // 
             // pointToolStripMenuItem
             // 
