@@ -1,4 +1,5 @@
-﻿using System;
+﻿using OOPLabs.Lab2;
+using System;
 using System.Drawing;
 using System.Windows.Forms;
 
@@ -14,10 +15,10 @@ namespace OOPLabs.Lab3
             InitializeComponent();
             DoubleBuffered = true;
 
-            MouseDown += FormLab2_MouseDown;
-            MouseMove += FormLab2_MouseMove;
-            MouseUp += FormLab2_MouseUp;
-            Paint += FormLab2_Paint;
+            MouseDown += FormLab3_MouseDown;
+            MouseMove += FormLab3_MouseMove;
+            MouseUp += FormLab3_MouseUp;
+            Paint += FormLab3_Paint;
             Load += FormLab3_Load;
         }
 
@@ -26,7 +27,7 @@ namespace OOPLabs.Lab3
             Text = "Graphic editor";
         }
 
-        private void FormLab2_MouseDown(object sender, MouseEventArgs e)
+        private void FormLab3_MouseDown(object sender, MouseEventArgs e)
         {
             if (e.Button == MouseButtons.Left)
             {
@@ -35,7 +36,7 @@ namespace OOPLabs.Lab3
             }
         }
 
-        private void FormLab2_MouseMove(object sender, MouseEventArgs e)
+        private void FormLab3_MouseMove(object sender, MouseEventArgs e)
         {
             if (isMouseDown)
             {
@@ -43,7 +44,7 @@ namespace OOPLabs.Lab3
             }
         }
 
-        private void FormLab2_MouseUp(object sender, MouseEventArgs e)
+        private void FormLab3_MouseUp(object sender, MouseEventArgs e)
         {
             if (e.Button == MouseButtons.Left && isMouseDown)
             {
@@ -52,7 +53,7 @@ namespace OOPLabs.Lab3
             }
         }
 
-        private void FormLab2_Paint(object sender, PaintEventArgs e)
+        private void FormLab3_Paint(object sender, PaintEventArgs e)
         {
             editorManager.OnPaint(e.Graphics);
 
@@ -69,12 +70,17 @@ namespace OOPLabs.Lab3
             lineToolStripMenuItem.Checked = false;
             rectToolStripMenuItem.Checked = false;
             ellipseToolStripMenuItem.Checked = false;
+            pointToolStripMenuItem1.Checked = false;
+            lineToolStripMenuItem1.Checked = false;     
+            rectToolStripMenuItem1.Checked = false;
+            ellipseToolStripMenuItem1.Checked = false;
         }
 
         private void pointToolStripMenuItem_Click_1(object sender, EventArgs e)
         {
             UncheckAllMenu();
             pointToolStripMenuItem.Checked = true;
+            pointToolStripMenuItem1.Checked = true;
             editorManager.StartPointEditor();
             this.Text = "Point mode";
         }
@@ -83,6 +89,7 @@ namespace OOPLabs.Lab3
         {
             UncheckAllMenu();
             lineToolStripMenuItem.Checked = true;
+            lineToolStripMenuItem1.Checked = true;
             editorManager.StartLineEditor();
             this.Text = "Line mode";
         }
@@ -91,6 +98,7 @@ namespace OOPLabs.Lab3
         {
             UncheckAllMenu();
             rectToolStripMenuItem.Checked = true;
+            rectToolStripMenuItem1.Checked = true;
             editorManager.StartRectEditor();
             this.Text = "Rectangle mode";
         }
@@ -99,8 +107,17 @@ namespace OOPLabs.Lab3
         {
             UncheckAllMenu();
             ellipseToolStripMenuItem.Checked = true;
+            ellipseToolStripMenuItem1.Checked = true;
             editorManager.StartEllipseEditor();
             this.Text = "Ellipse mode";
+        }
+
+        private void aboutToolStripMenuItem_Click(object sender, EventArgs e)
+        {
+            using (AboutForm aboutForm = new AboutForm())
+            {
+                aboutForm.ShowDialog(this);
+            }
         }
     }
 }
