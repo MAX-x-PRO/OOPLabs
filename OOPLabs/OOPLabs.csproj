@@ -45,9 +45,32 @@
     <Reference Include="System.Xml" />
   </ItemGroup>
   <ItemGroup>
+    <Compile Include="Lab2\AboutForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Lab2\AboutForm.Designer.cs">
+      <DependentUpon>AboutForm.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Lab2\Editors.cs" />
+    <Compile Include="Lab2\FormLab2.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Lab2\FormLab2.Designer.cs">
+      <DependentUpon>FormLab2.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Lab2\ShapeObjectsEditor.cs" />
+    <Compile Include="Lab2\Shapes.cs" />
     <Compile Include="Program.cs" />
     <Compile Include="Properties\AssemblyInfo.cs" />
     <Service Include="{94E38DFF-614B-4cbd-B67C-F211BB35CE8B}" />
+  </ItemGroup>
+  <ItemGroup>
+    <EmbeddedResource Include="Lab2\AboutForm.resx">
+      <DependentUpon>AboutForm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Lab2\FormLab2.resx">
+      <DependentUpon>FormLab2.cs</DependentUpon>
+    </EmbeddedResource>
   </ItemGroup>
   <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
 </Project>
