@@ -1,0 +1,21 @@
+﻿using OOPLabs.Lab1;
+using System;
+using System.Windows.Forms;
+
+namespace OOPLabs
+{
+    internal class Program
+    {
+        /// <summary>
+        /// Main entry point for the application.
+        /// </summary>
+        [STAThread]
+        private static void Main()
+        {
+            Application.EnableVisualStyles();
+            Application.SetCompatibleTextRenderingDefault(false);
+
+            Application.Run(new Form1());
+        }
+    }
+}
