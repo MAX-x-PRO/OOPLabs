@@ -65,10 +65,6 @@ namespace OOPLabs.Lab2
 
         private void UncheckAllMenu()
         {
-            pointToolStripMenuItem.Checked = false;
-            lineToolStripMenuItem.Checked = false;
-            rectToolStripMenuItem.Checked = false;
-            ellipseToolStripMenuItem.Checked = false;
             pointToolStripMenuItem1.Checked = false;
             lineToolStripMenuItem1.Checked = false;
             rectToolStripMenuItem1.Checked = false;
@@ -78,7 +74,6 @@ namespace OOPLabs.Lab2
         private void pointToolStripMenuItem_Click_1(object sender, EventArgs e)
         {
             UncheckAllMenu();
-            pointToolStripMenuItem.Checked = true;
             pointToolStripMenuItem1.Checked = true;
             editorManager.StartPointEditor();
         }
@@ -86,7 +81,6 @@ namespace OOPLabs.Lab2
         private void lineToolStripMenuItem_Click_1(object sender, EventArgs e)
         {
             UncheckAllMenu();
-            lineToolStripMenuItem.Checked = true;
             lineToolStripMenuItem1.Checked = true;
             editorManager.StartLineEditor();
 
@@ -95,7 +89,6 @@ namespace OOPLabs.Lab2
         private void rectToolStripMenuItem_Click_1(object sender, EventArgs e)
         {
             UncheckAllMenu();
-            rectToolStripMenuItem.Checked = true;
             rectToolStripMenuItem1.Checked = true;
             editorManager.StartRectEditor();
         }
@@ -103,7 +96,6 @@ namespace OOPLabs.Lab2
         private void ellipseToolStripMenuItem_Click_1(object sender, EventArgs e)
         {
             UncheckAllMenu();
-            ellipseToolStripMenuItem.Checked = true;
             ellipseToolStripMenuItem1.Checked = true;
             editorManager.StartEllipseEditor();
         }
