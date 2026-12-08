@@ -1,6 +1,4 @@
-﻿using OOPLabs.Lab1;
-using OOPLabs.Lab2;
-using OOPLabs.Lab3;
+﻿using OOPLabs.Lab3;
 using System;
 using System.Windows.Forms;
 
