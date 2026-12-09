@@ -13,7 +13,7 @@ namespace OOPLabs.Lab4.Shapes
         {
             using (Brush brush = new SolidBrush(Color.Black))
             {
-                g.FillRectangle(brush, x1 - 1, y1 - 1, 3, 3);
+                g.FillRectangle(brush, x1 - 3, y1 - 3, 5, 5);
             }
         }
 

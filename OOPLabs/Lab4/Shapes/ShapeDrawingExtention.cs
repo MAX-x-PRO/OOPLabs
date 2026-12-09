@@ -5,15 +5,15 @@ using System.Drawing.Drawing2D;
 using System.Linq;
 using System.Text;
 using System.Threading.Tasks;
+using OOPLabs.Lab4.Interfaces;
 
 namespace OOPLabs.Lab4.Shapes
 {
-
     public static class ShapeDrawingExtensions
     {
         public static void ShowLine(this ILineShape shape, Graphics g, int x1, int y1, int x2, int y2, bool isPreview = false)
         {
-            using (Pen pen = new Pen(Color.Black, 1))
+            using (Pen pen = new Pen(Color.Black, 3))
             {
                 if (isPreview)
                     pen.DashStyle = DashStyle.Dash;
@@ -34,7 +34,7 @@ namespace OOPLabs.Lab4.Shapes
                 g.FillEllipse(fillBrush, x, y, width, height);
             }
 
-            using (Pen pen = new Pen(Color.Black, 1))
+            using (Pen pen = new Pen(Color.Black, 3))
             {
                 if (isPreview)
                     pen.DashStyle = DashStyle.Dash;

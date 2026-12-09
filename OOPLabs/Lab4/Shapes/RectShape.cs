@@ -30,7 +30,7 @@ namespace OOPLabs.Lab4.Shapes
                 }
             }
 
-            using (Pen pen = new Pen(Color.Black, 1))
+            using (Pen pen = new Pen(Color.Black, 3))
             {
                 if (isPreview)
                     pen.DashStyle = DashStyle.Dash;

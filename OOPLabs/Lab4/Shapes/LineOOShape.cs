@@ -16,8 +16,8 @@ namespace OOPLabs.Lab4.Shapes
         {
             base.Show(g, isPreview);
 
-            this.ShowEllipse(g, x1 - Radius, y1 - Radius, x1 + Radius, y1 + Radius, isPreview, Brushes.LightPink);
-            this.ShowEllipse(g, x2 - Radius, y2 - Radius, x2 + Radius, y2 + Radius, isPreview, Brushes.LightPink);
+            this.ShowEllipse(g, x1 - Radius, y1 - Radius, x1 + Radius, y1 + Radius, isPreview, Brushes.Aqua);
+            this.ShowEllipse(g, x2 - Radius, y2 - Radius, x2 + Radius, y2 + Radius, isPreview, Brushes.Aqua);
         }
 
         public override Shape Clone() => new LineOOShape();
