@@ -45,9 +45,66 @@
     <Reference Include="System.Xml" />
   </ItemGroup>
   <ItemGroup>
+    <Compile Include="Lab5\AboutForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Lab5\AboutForm.Designer.cs">
+      <DependentUpon>AboutForm.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Lab5\FormLab5.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Lab5\FormLab5.Designer.cs">
+      <DependentUpon>FormLab5.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Lab5\Interfaces\IEllipseShape.cs" />
+    <Compile Include="Lab5\Interfaces\ILineShape.cs" />
+    <Compile Include="Lab5\MyEditor.cs" />
+    <Compile Include="Lab5\MyTableForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Lab5\MyTableForm.Designer.cs">
+      <DependentUpon>MyTableForm.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Lab5\Shapes\CubeShape.cs" />
+    <Compile Include="Lab5\Shapes\EllipseShape.cs" />
+    <Compile Include="Lab5\Shapes\LineOOShape.cs" />
+    <Compile Include="Lab5\Shapes\LineShape.cs" />
+    <Compile Include="Lab5\Shapes\PointShape.cs" />
+    <Compile Include="Lab5\Shapes\RectShape.cs" />
+    <Compile Include="Lab5\Shapes\Shape.cs" />
+    <Compile Include="Lab5\Shapes\ShapeDrawingExtention.cs" />
     <Compile Include="Program.cs" />
     <Compile Include="Properties\AssemblyInfo.cs" />
+    <Compile Include="Properties\Resources.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>Resources.resx</DependentUpon>
+    </Compile>
     <Service Include="{94E38DFF-614B-4cbd-B67C-F211BB35CE8B}" />
+  </ItemGroup>
+  <ItemGroup>
+    <EmbeddedResource Include="Lab5\AboutForm.resx">
+      <DependentUpon>AboutForm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Lab5\FormLab5.resx">
+      <DependentUpon>FormLab5.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Lab5\MyTableForm.resx">
+      <DependentUpon>MyTableForm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Properties\Resources.resx">
+      <Generator>ResXFileCodeGenerator</Generator>
+      <LastGenOutput>Resources.Designer.cs</LastGenOutput>
+    </EmbeddedResource>
+  </ItemGroup>
+  <ItemGroup>
+    <Content Include="Lab5\Resources\cube.png" />
+    <Content Include="Lab5\Resources\diagonal-line.png" />
+    <Content Include="Lab5\Resources\dot.png" />
+    <Content Include="Lab5\Resources\ellipse.png" />
+    <Content Include="Lab5\Resources\OlineO.png" />
+    <Content Include="Lab5\Resources\rectangle.png" />
   </ItemGroup>
   <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
 </Project>
