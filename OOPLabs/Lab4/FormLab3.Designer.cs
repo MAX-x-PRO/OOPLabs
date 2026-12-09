@@ -1,4 +1,4 @@
-﻿namespace OOPLabs.Lab3
+﻿namespace OOPLabs.Lab4
 {
     partial class FormLab3
     {
@@ -31,19 +31,19 @@
             this.components = new System.ComponentModel.Container();
             System.ComponentModel.ComponentResourceManager resources = new System.ComponentModel.ComponentResourceManager(typeof(FormLab3));
             this.toolStrip1 = new System.Windows.Forms.ToolStrip();
-            this.menuStrip1 = new System.Windows.Forms.MenuStrip();
-            this.файлToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();
-            this.обєктиToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();
-            this.aboutToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();
-            this.contextMenuStrip1 = new System.Windows.Forms.ContextMenuStrip(this.components);
-            this.pointToolStripMenuItem1 = new System.Windows.Forms.ToolStripMenuItem();
-            this.lineToolStripMenuItem1 = new System.Windows.Forms.ToolStripMenuItem();
-            this.rectToolStripMenuItem1 = new System.Windows.Forms.ToolStripMenuItem();
-            this.ellipseToolStripMenuItem1 = new System.Windows.Forms.ToolStripMenuItem();
             this.pointToolStripMenuItem = new System.Windows.Forms.ToolStripButton();
             this.lineToolStripMenuItem = new System.Windows.Forms.ToolStripButton();
             this.rectToolStripMenuItem = new System.Windows.Forms.ToolStripButton();
             this.ellipseToolStripMenuItem = new System.Windows.Forms.ToolStripButton();
+            this.menuStrip1 = new System.Windows.Forms.MenuStrip();
+            this.файлToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();
+            this.обєктиToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();
+            this.pointToolStripMenuItem1 = new System.Windows.Forms.ToolStripMenuItem();
+            this.lineToolStripMenuItem1 = new System.Windows.Forms.ToolStripMenuItem();
+            this.rectToolStripMenuItem1 = new System.Windows.Forms.ToolStripMenuItem();
+            this.ellipseToolStripMenuItem1 = new System.Windows.Forms.ToolStripMenuItem();
+            this.aboutToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();
+            this.contextMenuStrip1 = new System.Windows.Forms.ContextMenuStrip(this.components);
             this.toolStrip1.SuspendLayout();
             this.menuStrip1.SuspendLayout();
             this.SuspendLayout();
@@ -64,6 +64,49 @@
             this.toolStrip1.TabIndex = 1;
             this.toolStrip1.Text = "toolStrip1";
             this.toolStrip1.TextDirection = System.Windows.Forms.ToolStripTextDirection.Vertical90;
+            // 
+            // pointToolStripMenuItem
+            // 
+            this.pointToolStripMenuItem.DisplayStyle = System.Windows.Forms.ToolStripItemDisplayStyle.Image;
+            this.pointToolStripMenuItem.Image = ((System.Drawing.Image)(resources.GetObject("pointToolStripMenuItem.Image")));
+            this.pointToolStripMenuItem.ImageTransparentColor = System.Drawing.Color.Magenta;
+            this.pointToolStripMenuItem.Name = "pointToolStripMenuItem";
+            this.pointToolStripMenuItem.Size = new System.Drawing.Size(34, 36);
+            this.pointToolStripMenuItem.Text = "Point";
+            this.pointToolStripMenuItem.Click += new System.EventHandler(this.pointToolStripMenuItem_Click_1);
+            // 
+            // lineToolStripMenuItem
+            // 
+            this.lineToolStripMenuItem.DisplayStyle = System.Windows.Forms.ToolStripItemDisplayStyle.Image;
+            this.lineToolStripMenuItem.Image = ((System.Drawing.Image)(resources.GetObject("lineToolStripMenuItem.Image")));
+            this.lineToolStripMenuItem.ImageTransparentColor = System.Drawing.Color.Magenta;
+            this.lineToolStripMenuItem.Name = "lineToolStripMenuItem";
+            this.lineToolStripMenuItem.Size = new System.Drawing.Size(34, 36);
+            this.lineToolStripMenuItem.Text = "toolStripButton1";
+            this.lineToolStripMenuItem.ToolTipText = "Line";
+            this.lineToolStripMenuItem.Click += new System.EventHandler(this.lineToolStripMenuItem_Click_1);
+            // 
+            // rectToolStripMenuItem
+            // 
+            this.rectToolStripMenuItem.DisplayStyle = System.Windows.Forms.ToolStripItemDisplayStyle.Image;
+            this.rectToolStripMenuItem.Font = new System.Drawing.Font("Segoe UI", 15.75F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(204)));
+            this.rectToolStripMenuItem.Image = ((System.Drawing.Image)(resources.GetObject("rectToolStripMenuItem.Image")));
+            this.rectToolStripMenuItem.ImageTransparentColor = System.Drawing.Color.Magenta;
+            this.rectToolStripMenuItem.Name = "rectToolStripMenuItem";
+            this.rectToolStripMenuItem.Overflow = System.Windows.Forms.ToolStripItemOverflow.Never;
+            this.rectToolStripMenuItem.Size = new System.Drawing.Size(34, 36);
+            this.rectToolStripMenuItem.Text = "Rectangle";
+            this.rectToolStripMenuItem.Click += new System.EventHandler(this.rectToolStripMenuItem_Click_1);
+            // 
+            // ellipseToolStripMenuItem
+            // 
+            this.ellipseToolStripMenuItem.DisplayStyle = System.Windows.Forms.ToolStripItemDisplayStyle.Image;
+            this.ellipseToolStripMenuItem.Image = ((System.Drawing.Image)(resources.GetObject("ellipseToolStripMenuItem.Image")));
+            this.ellipseToolStripMenuItem.ImageTransparentColor = System.Drawing.Color.Magenta;
+            this.ellipseToolStripMenuItem.Name = "ellipseToolStripMenuItem";
+            this.ellipseToolStripMenuItem.Size = new System.Drawing.Size(34, 36);
+            this.ellipseToolStripMenuItem.Text = "Ellipse";
+            this.ellipseToolStripMenuItem.Click += new System.EventHandler(this.ellipseToolStripMenuItem_Click_1);
             // 
             // menuStrip1
             // 
@@ -94,6 +137,34 @@
             this.обєктиToolStripMenuItem.Size = new System.Drawing.Size(62, 20);
             this.обєктиToolStripMenuItem.Text = "Об\'єкти";
             // 
+            // pointToolStripMenuItem1
+            // 
+            this.pointToolStripMenuItem1.Name = "pointToolStripMenuItem1";
+            this.pointToolStripMenuItem1.Size = new System.Drawing.Size(149, 22);
+            this.pointToolStripMenuItem1.Text = "Точка";
+            this.pointToolStripMenuItem1.Click += new System.EventHandler(this.pointToolStripMenuItem_Click_1);
+            // 
+            // lineToolStripMenuItem1
+            // 
+            this.lineToolStripMenuItem1.Name = "lineToolStripMenuItem1";
+            this.lineToolStripMenuItem1.Size = new System.Drawing.Size(149, 22);
+            this.lineToolStripMenuItem1.Text = "Лінія";
+            this.lineToolStripMenuItem1.Click += new System.EventHandler(this.lineToolStripMenuItem_Click_1);
+            // 
+            // rectToolStripMenuItem1
+            // 
+            this.rectToolStripMenuItem1.Name = "rectToolStripMenuItem1";
+            this.rectToolStripMenuItem1.Size = new System.Drawing.Size(149, 22);
+            this.rectToolStripMenuItem1.Text = "Прямокутник";
+            this.rectToolStripMenuItem1.Click += new System.EventHandler(this.rectToolStripMenuItem_Click_1);
+            // 
+            // ellipseToolStripMenuItem1
+            // 
+            this.ellipseToolStripMenuItem1.Name = "ellipseToolStripMenuItem1";
+            this.ellipseToolStripMenuItem1.Size = new System.Drawing.Size(149, 22);
+            this.ellipseToolStripMenuItem1.Text = "Еліпс";
+            this.ellipseToolStripMenuItem1.Click += new System.EventHandler(this.ellipseToolStripMenuItem_Click_1);
+            // 
             // aboutToolStripMenuItem
             // 
             this.aboutToolStripMenuItem.Name = "aboutToolStripMenuItem";
@@ -105,77 +176,6 @@
             // 
             this.contextMenuStrip1.Name = "contextMenuStrip1";
             this.contextMenuStrip1.Size = new System.Drawing.Size(61, 4);
-            // 
-            // pointToolStripMenuItem1
-            // 
-            this.pointToolStripMenuItem1.Name = "pointToolStripMenuItem1";
-            this.pointToolStripMenuItem1.Size = new System.Drawing.Size(180, 22);
-            this.pointToolStripMenuItem1.Text = "Точка";
-            this.pointToolStripMenuItem1.Click += new System.EventHandler(this.pointToolStripMenuItem_Click_1);
-            // 
-            // lineToolStripMenuItem1
-            // 
-            this.lineToolStripMenuItem1.Name = "lineToolStripMenuItem1";
-            this.lineToolStripMenuItem1.Size = new System.Drawing.Size(180, 22);
-            this.lineToolStripMenuItem1.Text = "Лінія";
-            this.lineToolStripMenuItem1.Click += new System.EventHandler(this.lineToolStripMenuItem_Click_1);
-            // 
-            // rectToolStripMenuItem1
-            // 
-            this.rectToolStripMenuItem1.Name = "rectToolStripMenuItem1";
-            this.rectToolStripMenuItem1.Size = new System.Drawing.Size(180, 22);
-            this.rectToolStripMenuItem1.Text = "Прямокутник";
-            this.rectToolStripMenuItem1.Click += new System.EventHandler(this.rectToolStripMenuItem_Click_1);
-            // 
-            // ellipseToolStripMenuItem1
-            // 
-            this.ellipseToolStripMenuItem1.Name = "ellipseToolStripMenuItem1";
-            this.ellipseToolStripMenuItem1.Size = new System.Drawing.Size(180, 22);
-            this.ellipseToolStripMenuItem1.Text = "Еліпс";
-            this.ellipseToolStripMenuItem1.Click += new System.EventHandler(this.ellipseToolStripMenuItem_Click_1);
-            // 
-            // pointToolStripMenuItem
-            // 
-            this.pointToolStripMenuItem.DisplayStyle = System.Windows.Forms.ToolStripItemDisplayStyle.Image;
-            this.pointToolStripMenuItem.Image = global::OOPLabs.Properties.Resources.dot;
-            this.pointToolStripMenuItem.ImageTransparentColor = System.Drawing.Color.Magenta;
-            this.pointToolStripMenuItem.Name = "pointToolStripMenuItem";
-            this.pointToolStripMenuItem.Size = new System.Drawing.Size(34, 36);
-            this.pointToolStripMenuItem.Text = "Point";
-            this.pointToolStripMenuItem.Click += new System.EventHandler(this.pointToolStripMenuItem_Click_1);
-            // 
-            // lineToolStripMenuItem
-            // 
-            this.lineToolStripMenuItem.DisplayStyle = System.Windows.Forms.ToolStripItemDisplayStyle.Image;
-            this.lineToolStripMenuItem.Image = global::OOPLabs.Properties.Resources.diagonal_line;
-            this.lineToolStripMenuItem.ImageTransparentColor = System.Drawing.Color.Magenta;
-            this.lineToolStripMenuItem.Name = "lineToolStripMenuItem";
-            this.lineToolStripMenuItem.Size = new System.Drawing.Size(34, 36);
-            this.lineToolStripMenuItem.Text = "toolStripButton1";
-            this.lineToolStripMenuItem.ToolTipText = "Line";
-            this.lineToolStripMenuItem.Click += new System.EventHandler(this.lineToolStripMenuItem_Click_1);
-            // 
-            // rectToolStripMenuItem
-            // 
-            this.rectToolStripMenuItem.DisplayStyle = System.Windows.Forms.ToolStripItemDisplayStyle.Image;
-            this.rectToolStripMenuItem.Font = new System.Drawing.Font("Segoe UI", 15.75F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(204)));
-            this.rectToolStripMenuItem.Image = ((System.Drawing.Image)(resources.GetObject("rectToolStripMenuItem.Image")));
-            this.rectToolStripMenuItem.ImageTransparentColor = System.Drawing.Color.Magenta;
-            this.rectToolStripMenuItem.Name = "rectToolStripMenuItem";
-            this.rectToolStripMenuItem.Overflow = System.Windows.Forms.ToolStripItemOverflow.Never;
-            this.rectToolStripMenuItem.Size = new System.Drawing.Size(34, 36);
-            this.rectToolStripMenuItem.Text = "Rectangle";
-            this.rectToolStripMenuItem.Click += new System.EventHandler(this.rectToolStripMenuItem_Click_1);
-            // 
-            // ellipseToolStripMenuItem
-            // 
-            this.ellipseToolStripMenuItem.DisplayStyle = System.Windows.Forms.ToolStripItemDisplayStyle.Image;
-            this.ellipseToolStripMenuItem.Image = global::OOPLabs.Properties.Resources.ellipse;
-            this.ellipseToolStripMenuItem.ImageTransparentColor = System.Drawing.Color.Magenta;
-            this.ellipseToolStripMenuItem.Name = "ellipseToolStripMenuItem";
-            this.ellipseToolStripMenuItem.Size = new System.Drawing.Size(34, 36);
-            this.ellipseToolStripMenuItem.Text = "Ellipse";
-            this.ellipseToolStripMenuItem.Click += new System.EventHandler(this.ellipseToolStripMenuItem_Click_1);
             // 
             // FormLab3
             // 

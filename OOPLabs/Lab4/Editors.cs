@@ -2,7 +2,7 @@
 using System.Drawing;
 using System.Windows.Forms;
 
-namespace OOPLabs.Lab3
+namespace OOPLabs.Lab4
 {
     public abstract class Editor
     {

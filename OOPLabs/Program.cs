@@ -1,6 +1,4 @@
-﻿using OOPLabs.Lab1;
-using OOPLabs.Lab2;
-using OOPLabs.Lab3;
+﻿using OOPLabs.Lab4;
 using System;
 using System.Windows.Forms;
 
@@ -17,7 +15,7 @@ namespace OOPLabs
             Application.EnableVisualStyles();
             Application.SetCompatibleTextRenderingDefault(false);
 
-            Application.Run();
+            Application.Run(new FormLab3());
         }
     }
 }

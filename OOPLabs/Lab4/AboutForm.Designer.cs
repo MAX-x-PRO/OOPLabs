@@ -1,4 +1,4 @@
-﻿namespace OOPLabs.Lab2
+﻿namespace OOPLabs.Lab4
 {
     partial class AboutForm
     {

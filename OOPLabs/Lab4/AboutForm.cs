@@ -8,7 +8,7 @@ using System.Text;
 using System.Threading.Tasks;
 using System.Windows.Forms;
 
-namespace OOPLabs.Lab2
+namespace OOPLabs.Lab4
 {
     public partial class AboutForm : Form
     {
