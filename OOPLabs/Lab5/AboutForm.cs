@@ -12,6 +12,9 @@ namespace OOPLabs.Lab5
 {
     public partial class AboutForm : Form
     {
-
+        public AboutForm()
+        {
+            InitializeComponent();
+        }
     }
 }

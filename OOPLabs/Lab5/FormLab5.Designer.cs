@@ -306,12 +306,14 @@
             this.cubeToolStripMenuItem1.Name = "cubeToolStripMenuItem1";
             this.cubeToolStripMenuItem1.Size = new System.Drawing.Size(181, 22);
             this.cubeToolStripMenuItem1.Text = "Каркас куба";
+            this.cubeToolStripMenuItem1.Click += new System.EventHandler(this.cubeToolStripMenuItem_Click_1);
             // 
             // lineOOToolStripMenuItem1
             // 
             this.lineOOToolStripMenuItem1.Name = "lineOOToolStripMenuItem1";
             this.lineOOToolStripMenuItem1.Size = new System.Drawing.Size(181, 22);
             this.lineOOToolStripMenuItem1.Text = "Лінія з кружечками";
+            this.lineOOToolStripMenuItem1.Click += new System.EventHandler(this.lineOOToolStripMenuItem_Click_1);
             // 
             // aboutToolStripMenuItem
             // 

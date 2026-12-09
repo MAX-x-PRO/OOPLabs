@@ -258,7 +258,7 @@ namespace OOPLabs.Lab5
 
         private void cubeToolStripMenuItem_Click_1(object sender, EventArgs e)
         {
-            SelectShape(new CubeShape(), "Cube wireframe mode", cubeStripButton, cubeToolStripMenuItem1);
+            SelectShape(new CubeShape(), "Cube mode", cubeStripButton, cubeToolStripMenuItem1);
         }
 
         private void aboutToolStripMenuItem_Click(object sender, EventArgs e)
