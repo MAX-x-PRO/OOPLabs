@@ -1,3 +1,5 @@
 <Solution>
-  <Project Path="OOPLabs/OOPLabs.csproj" />
+  <Project Path="Object2/Object2.csproj" Id="bfc25e12-9fe6-41e1-9f1d-2bfd033b03cb" />
+  <Project Path="Object3/Object3.csproj" Id="a80fd8b5-b3e1-47ad-927b-de4814eb3cb4" />
+  <Project Path="OOPLabs/lab6.csproj" />
 </Solution>
