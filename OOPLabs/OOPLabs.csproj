@@ -73,7 +73,8 @@
     </EmbeddedResource>
   </ItemGroup>
   <ItemGroup>
-    <None Include="Lab2\report_lab2_oop.pdf" />
+    <None Include="ClassDiagram.cd" />
+    <None Include="Lab2\Lab2 Report.pdf" />
   </ItemGroup>
   <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
 </Project>
