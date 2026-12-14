@@ -77,7 +77,10 @@
     </Compile>
     <Service Include="{94E38DFF-614B-4cbd-B67C-F211BB35CE8B}" />
   </ItemGroup>
-  <ItemGroup />
+  <ItemGroup>
+    <None Include="Lab4\ClassDiagram.cd" />
+    <None Include="Lab4\Lab 4 Report.pdf" />
+  </ItemGroup>
   <ItemGroup>
     <EmbeddedResource Include="Lab4\AboutForm.resx">
       <DependentUpon>AboutForm.cs</DependentUpon>

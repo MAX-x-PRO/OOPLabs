@@ -1,0 +1,156 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<ClassDiagram MajorVersion="1" MinorVersion="1">
+  <Class Name="OOPLabs.Lab4.Shapes.CubeShape">
+    <Position X="18.25" Y="7.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAgAAAAAAAAAAAAAAAAAAAAAAAAEAAAAAAAAAAAAABA=</HashCode>
+      <FileName>Lab4\Shapes\CubeShape.cs</FileName>
+    </TypeIdentifier>
+    <Lollipop Position="0.2" />
+  </Class>
+  <Class Name="OOPLabs.Lab4.Shapes.EllipseShape">
+    <Position X="13.75" Y="5.25" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAAAAAAAAAAAAAAAAAAAAAAEAAAAAAAAAAAAABA=</HashCode>
+      <FileName>Lab4\Shapes\EllipseShape.cs</FileName>
+    </TypeIdentifier>
+    <Lollipop Position="0.2" />
+  </Class>
+  <Class Name="OOPLabs.Lab4.Shapes.LineOOShape">
+    <Position X="11.5" Y="7.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAIAAAAAAAAAAAAAAAAAAAAAAAEAAAAAAAAAAAAABA=</HashCode>
+      <FileName>Lab4\Shapes\LineOOShape.cs</FileName>
+    </TypeIdentifier>
+    <Lollipop Position="0.2" />
+  </Class>
+  <Class Name="OOPLabs.Lab4.Shapes.LineShape">
+    <Position X="11.5" Y="5.25" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAAAAAAAAAAAAAAAAAAAAAAEAAAAAAAAAAAAABA=</HashCode>
+      <FileName>Lab4\Shapes\LineShape.cs</FileName>
+    </TypeIdentifier>
+    <Lollipop Position="0.2" />
+  </Class>
+  <Class Name="OOPLabs.Lab4.Shapes.PointShape">
+    <Position X="16" Y="5.25" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAAAAAAAAAAAAAAAAAAAAAAEAAAAAAAAAAAAABA=</HashCode>
+      <FileName>Lab4\Shapes\PointShape.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="OOPLabs.Lab4.Shapes.RectShape">
+    <Position X="18.25" Y="5.25" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAgAAAAAAAAAAAAAAAAAAAAAAAAEAAAAAAAAAAAAABA=</HashCode>
+      <FileName>Lab4\Shapes\RectShape.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="OOPLabs.Lab4.Shapes.Shape">
+    <Position X="14.75" Y="2" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAAAAAAABAAAAAAAAAAAAwAEAACAAQAAAAAAABA=</HashCode>
+      <FileName>Lab4\Shapes\Shape.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="OOPLabs.Lab4.Shapes.ShapeDrawingExtensions">
+    <Position X="15" Y="7" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAAAACAAAAAAAAAAAAAAAAAAAAAAAAAAAAAABAA=</HashCode>
+      <FileName>Lab4\Shapes\ShapeDrawingExtention.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="OOPLabs.Lab4.AboutForm">
+    <Position X="5.25" Y="6" Width="1.5" />
+    <Members>
+      <Field Name="btnClose" Hidden="true" />
+      <Field Name="components" Hidden="true" />
+      <Method Name="Dispose" Hidden="true" />
+      <Method Name="InitializeComponent" Hidden="true" />
+      <Field Name="label1" Hidden="true" />
+      <Field Name="label10" Hidden="true" />
+      <Field Name="label11" Hidden="true" />
+      <Field Name="label12" Hidden="true" />
+      <Field Name="label13" Hidden="true" />
+      <Field Name="label2" Hidden="true" />
+      <Field Name="label3" Hidden="true" />
+      <Field Name="label4" Hidden="true" />
+      <Field Name="label5" Hidden="true" />
+      <Field Name="label6" Hidden="true" />
+      <Field Name="label7" Hidden="true" />
+      <Field Name="label8" Hidden="true" />
+      <Field Name="label9" Hidden="true" />
+    </Members>
+    <TypeIdentifier>
+      <HashCode>8AAAAAAAACAAABAAAACAAAACAAAAAAAAAIAAAAAAAAA=</HashCode>
+      <FileName>Lab4\AboutForm.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="OOPLabs.Lab4.FormLab4">
+    <Position X="7.25" Y="6" Width="2.5" />
+    <Members>
+      <Field Name="aboutToolStripMenuItem" Hidden="true" />
+      <Field Name="components" Hidden="true" />
+      <Field Name="cubeStripButton" Hidden="true" />
+      <Field Name="cubeToolStripMenuItem" Hidden="true" />
+      <Field Name="cubeToolStripMenuItem1" Hidden="true" />
+      <Method Name="Dispose" Hidden="true" />
+      <Field Name="ellipseStripButton" Hidden="true" />
+      <Field Name="ellipseToolStripMenuItem" Hidden="true" />
+      <Field Name="ellipseToolStripMenuItem1" Hidden="true" />
+      <Method Name="InitializeComponent" Hidden="true" />
+      <Field Name="isMouseDown" Hidden="true" />
+      <Field Name="lineOOStripButton" Hidden="true" />
+      <Field Name="lineOOToolStripMenuItem" Hidden="true" />
+      <Field Name="lineOOToolStripMenuItem1" Hidden="true" />
+      <Field Name="lineStripButton" Hidden="true" />
+      <Field Name="lineToolStripMenuItem" Hidden="true" />
+      <Field Name="lineToolStripMenuItem1" Hidden="true" />
+      <Field Name="menuStrip1" Hidden="true" />
+      <Field Name="pointStripButton" Hidden="true" />
+      <Field Name="pointToolStripMenuItem" Hidden="true" />
+      <Field Name="pointToolStripMenuItem1" Hidden="true" />
+      <Field Name="rectStripButton" Hidden="true" />
+      <Field Name="rectToolStripMenuItem" Hidden="true" />
+      <Field Name="rectToolStripMenuItem1" Hidden="true" />
+      <Field Name="toolStrip1" Hidden="true" />
+      <Field Name="обєктиToolStripMenuItem" Hidden="true" />
+      <Field Name="файлToolStripMenuItem" Hidden="true" />
+    </Members>
+    <TypeIdentifier>
+      <HashCode>AQIABgRIQCAgBgAQAESCIFACAAgAAAASICACJOkAJAA=</HashCode>
+      <FileName>Lab4\FormLab4.cs</FileName>
+    </TypeIdentifier>
+    <ShowAsAssociation>
+      <Field Name="editorManager" />
+    </ShowAsAssociation>
+  </Class>
+  <Class Name="OOPLabs.Lab4.MyEditor" BaseTypeListCollapsed="true">
+    <Position X="7.75" Y="2.25" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AgCAAAAAACAAAAAgBAAAQAAAABBAAAAAEAAAAAAABAA=</HashCode>
+      <FileName>Lab4\MyEditor.cs</FileName>
+    </TypeIdentifier>
+    <ShowAsAssociation>
+      <Field Name="activeShape" />
+      <Field Name="currentPrototype" />
+      <Field Name="shapes" />
+    </ShowAsAssociation>
+    <Lollipop Position="0.212" Collapsed="true" />
+  </Class>
+  <Interface Name="OOPLabs.Lab4.Interfaces.IEllipseShape">
+    <Position X="14" Y="9.25" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA=</HashCode>
+      <FileName>Lab4\Interfaces\IEllipseShape.cs</FileName>
+    </TypeIdentifier>
+  </Interface>
+  <Interface Name="OOPLabs.Lab4.Interfaces.ILineShape">
+    <Position X="16" Y="9.25" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA=</HashCode>
+      <FileName>Lab4\Interfaces\ILineShape.cs</FileName>
+    </TypeIdentifier>
+  </Interface>
+  <Font Name="Segoe UI" Size="9" />
+</ClassDiagram>
