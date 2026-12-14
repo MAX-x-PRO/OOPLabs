@@ -81,7 +81,10 @@
       <LastGenOutput>Resources.Designer.cs</LastGenOutput>
     </EmbeddedResource>
   </ItemGroup>
-  <ItemGroup />
+  <ItemGroup>
+    <None Include="ClassDiagram.cd" />
+    <None Include="Lab3\Lab 3 Report.pdf" />
+  </ItemGroup>
   <ItemGroup>
     <Content Include="Lab3\Resources\diagonal-line.png" />
     <Content Include="Lab3\Resources\dot.png" />
