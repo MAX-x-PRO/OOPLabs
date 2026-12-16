@@ -106,5 +106,9 @@
     <Content Include="Lab5\Resources\OlineO.png" />
     <Content Include="Lab5\Resources\rectangle.png" />
   </ItemGroup>
+  <ItemGroup>
+    <None Include="Lab5\ClassDiagram.cd" />
+    <None Include="Lab5\Lab 5 Report.pdf" />
+  </ItemGroup>
   <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
 </Project>

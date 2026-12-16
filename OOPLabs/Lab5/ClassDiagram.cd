@@ -1,0 +1,182 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<ClassDiagram MajorVersion="1" MinorVersion="1">
+  <Class Name="OOPLabs.Lab5.FormLab5">
+    <Position X="5.5" Y="3.25" Width="2.5" />
+    <Members>
+      <Field Name="aboutToolStripMenuItem" Hidden="true" />
+      <Field Name="clearToolStripMenuItem" Hidden="true" />
+      <Field Name="components" Hidden="true" />
+      <Field Name="cubeStripButton" Hidden="true" />
+      <Field Name="cubeToolStripMenuItem" Hidden="true" />
+      <Field Name="cubeToolStripMenuItem1" Hidden="true" />
+      <Method Name="Dispose" Hidden="true" />
+      <Field Name="ellipseStripButton" Hidden="true" />
+      <Field Name="ellipseToolStripMenuItem" Hidden="true" />
+      <Field Name="ellipseToolStripMenuItem1" Hidden="true" />
+      <Method Name="InitializeComponent" Hidden="true" />
+      <Field Name="isMouseDown" Hidden="true" />
+      <Field Name="lineOOStripButton" Hidden="true" />
+      <Field Name="lineOOToolStripMenuItem" Hidden="true" />
+      <Field Name="lineOOToolStripMenuItem1" Hidden="true" />
+      <Field Name="lineStripButton" Hidden="true" />
+      <Field Name="lineToolStripMenuItem" Hidden="true" />
+      <Field Name="lineToolStripMenuItem1" Hidden="true" />
+      <Field Name="loadToolStripMenuItem" Hidden="true" />
+      <Field Name="menuStrip1" Hidden="true" />
+      <Field Name="pointStripButton" Hidden="true" />
+      <Field Name="pointToolStripMenuItem" Hidden="true" />
+      <Field Name="pointToolStripMenuItem1" Hidden="true" />
+      <Field Name="rectStripButton" Hidden="true" />
+      <Field Name="rectToolStripMenuItem" Hidden="true" />
+      <Field Name="rectToolStripMenuItem1" Hidden="true" />
+      <Field Name="saveToolStripMenuItem" Hidden="true" />
+      <Field Name="tableStripButton" Hidden="true" />
+      <Field Name="tableToolStripMenuItem" Hidden="true" />
+      <Field Name="toolStrip1" Hidden="true" />
+      <Field Name="обєктиToolStripMenuItem" Hidden="true" />
+      <Field Name="файлToolStripMenuItem" Hidden="true" />
+    </Members>
+    <AssociationLine Name="tableForm" Type="OOPLabs.Lab5.MyTableForm" FixedFromPoint="true" FixedToPoint="true">
+      <Path>
+        <Point X="5.5" Y="9.305" />
+        <Point X="3.938" Y="9.305" />
+        <Point X="3.938" Y="8.742" />
+      </Path>
+    </AssociationLine>
+    <AssociationLine Name="editorManager" Type="OOPLabs.Lab5.MyEditor" FixedFromPoint="true" FixedToPoint="true">
+      <Path>
+        <Point X="6.75" Y="3.25" />
+        <Point X="6.75" Y="2.875" />
+        <Point X="9.375" Y="2.875" />
+        <Point X="9.375" Y="3.25" />
+      </Path>
+    </AssociationLine>
+    <TypeIdentifier>
+      <HashCode>EwIABgxIQCCgBghSAWSGpFCCCAgIQAAaICACJOkQJAA=</HashCode>
+      <FileName>Lab5\FormLab5.cs</FileName>
+    </TypeIdentifier>
+    <ShowAsAssociation>
+      <Field Name="tableForm" />
+      <Field Name="editorManager" />
+    </ShowAsAssociation>
+  </Class>
+  <Class Name="OOPLabs.Lab5.MyTableForm">
+    <Position X="3" Y="4.75" Width="2.25" />
+    <Members>
+      <Field Name="clearBtn" Hidden="true" />
+      <Field Name="closeBtn" Hidden="true" />
+      <Field Name="components" Hidden="true" />
+      <Field Name="dgvShapes" Hidden="true" />
+      <Method Name="Dispose" Hidden="true" />
+      <Method Name="InitializeComponent" Hidden="true" />
+      <Field Name="isInternalUpdate" Hidden="true" />
+    </Members>
+    <TypeIdentifier>
+      <HashCode>AAAAAAAAEiAAIAAAAACgAhACAACAECgA0QgIAABAAAA=</HashCode>
+      <FileName>Lab5\MyTableForm.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="OOPLabs.Lab5.MyEditor">
+    <Position X="8.5" Y="3.25" Width="1.75" />
+    <TypeIdentifier>
+      <HashCode>AkSgAAAgACAAAAAgBCAAQAAgBhBAgEAAEAAAAARAFAA=</HashCode>
+      <FileName>Lab5\MyEditor.cs</FileName>
+    </TypeIdentifier>
+    <ShowAsAssociation>
+      <Field Name="activeShape" />
+      <Field Name="currentPrototype" />
+      <Field Name="instance" />
+      <Field Name="shapes" />
+    </ShowAsAssociation>
+  </Class>
+  <Class Name="OOPLabs.Lab5.AboutForm">
+    <Position X="3" Y="3.25" Width="1.5" />
+    <Members>
+      <Field Name="btnClose" Hidden="true" />
+      <Field Name="components" Hidden="true" />
+      <Method Name="Dispose" Hidden="true" />
+      <Method Name="InitializeComponent" Hidden="true" />
+      <Field Name="label1" Hidden="true" />
+      <Field Name="label2" Hidden="true" />
+    </Members>
+    <TypeIdentifier>
+      <HashCode>AAAAAAAAACAAABAAAACAAAACAAAAAAAAAIAAAAAAAAA=</HashCode>
+      <FileName>Lab5\AboutForm.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="OOPLabs.Lab5.Shapes.CubeShape">
+    <Position X="17.25" Y="8.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAgAAAAAAAAAAAAAAAAAAAAAAAAEAAAAAQAAAAAAABA=</HashCode>
+      <FileName>Lab5\Shapes\CubeShape.cs</FileName>
+    </TypeIdentifier>
+    <Lollipop Position="0.2" />
+  </Class>
+  <Class Name="OOPLabs.Lab5.Shapes.EllipseShape">
+    <Position X="12.75" Y="6" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAAAAAAAAAAAAAAAAAAAAAAEAAAAAQAAAAAAABA=</HashCode>
+      <FileName>Lab5\Shapes\EllipseShape.cs</FileName>
+    </TypeIdentifier>
+    <Lollipop Position="0.2" />
+  </Class>
+  <Class Name="OOPLabs.Lab5.Shapes.LineOOShape">
+    <Position X="10.5" Y="8.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAIAAAAAAAAAAAAAAAAAAAAAAAEAAAAAQAAAAAAABA=</HashCode>
+      <FileName>Lab5\Shapes\LineOOShape.cs</FileName>
+    </TypeIdentifier>
+    <Lollipop Position="0.2" />
+  </Class>
+  <Class Name="OOPLabs.Lab5.Shapes.LineShape">
+    <Position X="10.5" Y="6" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAAAAAAAAAAAAAAAAAAAAAAEAAAAAQAAAAAAABA=</HashCode>
+      <FileName>Lab5\Shapes\LineShape.cs</FileName>
+    </TypeIdentifier>
+    <Lollipop Position="0.2" />
+  </Class>
+  <Class Name="OOPLabs.Lab5.Shapes.PointShape">
+    <Position X="15" Y="6" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAAAAAAAAAAAAAAAAAAAAAAEAAAAAQAAAAAAABA=</HashCode>
+      <FileName>Lab5\Shapes\PointShape.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="OOPLabs.Lab5.Shapes.RectShape">
+    <Position X="17.25" Y="6" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAgAAAAAAAAAAAAAAAAAAAAAAAAEAAAAAQAAAAAAABA=</HashCode>
+      <FileName>Lab5\Shapes\RectShape.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="OOPLabs.Lab5.Shapes.Shape">
+    <Position X="14" Y="1.25" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAAAAAAABAAAAAADAAAAA6AFAACAAQAAAAAAABA=</HashCode>
+      <FileName>Lab5\Shapes\Shape.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="OOPLabs.Lab5.Shapes.ShapeDrawingExtensions">
+    <Position X="14" Y="8" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAAAACAAAAAAAAAAAAAAAAAAAAAAAAAAAAAABAA=</HashCode>
+      <FileName>Lab5\Shapes\ShapeDrawingExtention.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Interface Name="OOPLabs.Lab5.Interfaces.IEllipseShape">
+    <Position X="12.5" Y="9.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA=</HashCode>
+      <FileName>Lab5\Interfaces\IEllipseShape.cs</FileName>
+    </TypeIdentifier>
+  </Interface>
+  <Interface Name="OOPLabs.Lab5.Interfaces.ILineShape">
+    <Position X="15.5" Y="9.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA=</HashCode>
+      <FileName>Lab5\Interfaces\ILineShape.cs</FileName>
+    </TypeIdentifier>
+  </Interface>
+  <Font Name="Segoe UI" Size="9" />
+</ClassDiagram>

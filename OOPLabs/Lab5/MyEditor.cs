@@ -156,7 +156,7 @@ namespace OOPLabs.Lab5
             selectedIndex = -1;
             ShapesCleared?.Invoke();
 
-            string[] lines = File.ReadAllLines(filePath, Encoding.UTF8);
+            string[] lines = File.ReadAllLines(filePath, Encoding.UTF8);    
             foreach (string line in lines)
             {
                 if (string.IsNullOrWhiteSpace(line)) continue;
